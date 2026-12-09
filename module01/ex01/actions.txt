@@ -1,0 +1,12 @@
+
+| Action | Owner | Deadline |
+|--------|-------|----------|
+| Send the 3 matt brass lamp renders to Bazar Betelgeuse. | Sofia | Within 3 days |
+| Produce the 3 matt brass prototypes for the client. | Thomas | Within 9 days |
+| Confirm with Helena: 1,500 lamps for launch and 300 additional lamps one week after launch. | You | As soon as possible |
+| Arrange a call with Helena to discuss the project updates and answer her concerns. | You | Within the next few days |
+| Confirm the delivery quantities with Aiko so she can book transport. | You / Aiko | Within 4 days |
+| Follow up on the delivery of the first 1,500 glass globes to the Light City site. | Thomas / Aiko | In 21 days |
+| Confirm the delivery schedule for the additional 300 glass globes with Santraginus Glass. | Thomas / Kofi | One week after the first delivery |
+| Update the AUBE packaging with the new Bazar Betelgeuse logo and confirm the artwork deadline and approval process. | You / Sofia | As soon as possible |
+| Send Marek a short AUBE project status update, including risks and recommendations. | You | Before the management meeting in 3 days |
